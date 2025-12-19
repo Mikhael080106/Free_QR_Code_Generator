@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>QR Code Generator</h1>
+            <p class="subtitle">Generate QR codes from any URL instantly</p>
+        </header>
+
+        <section class="explanation">
+            <h2>About This App</h2>
+            <p>This QR Code Generator allows you to create QR codes from any website URL. Simply enter a link, click generate, and get a scannable QR code that you can download as an image.</p>
+            
+            <div class="features">
+                <div class="feature">
+                    <h3>📝 Easy to Use</h3>
+                    <p>Just paste your URL and click generate</p>
+                </div>
+                <div class="feature">
+                    <h3>📱 Scannable</h3>
+                    <p>QR codes work with any smartphone camera</p>
+                </div>
+                <div class="feature">
+                    <h3>💾 Downloadable</h3>
+                    <p>Save QR codes as PNG images</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="generator">
+            <h2>Generate Your QR Code</h2>
+            
+            <div class="input-section">
+                <input 
+                    type="url" 
+                    id="urlInput" 
+                    placeholder="Enter your URL (e.g., https://example.com)"
+                    required
+                >
+                <button id="generateBtn" class="btn btn-primary">Generate QR Code</button>
+            </div>
+
+            <div id="qrResult" class="qr-result hidden">
+                <h3>Your QR Code</h3>
+                <div id="qrcode"></div>
+                <button id="downloadBtn" class="btn btn-secondary">Download QR Code</button>
+                <p class="info">Scan this QR code to visit: <span id="generatedUrl"></span></p>
+            </div>
+        </section>
+
+        <footer>
+            <p>How to use:</p>
+            <ol>
+                <li>Enter the URL you want to convert into a QR code</li>
+                <li>Click "Generate QR Code" button</li>
+                <li>Scan the QR code with your smartphone camera</li>
+                <li>Click "Download QR Code" to save it as an image</li>
+            </ol>
+        </footer>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
